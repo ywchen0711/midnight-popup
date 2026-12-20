@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>午夜立體書 Midnight Pop-Up Book</title>
+<meta name="description" content="給 11 歲小孩的恐怖立體書：殭屍與吸血鬼的故事，最可怕的地方會從書裡彈出來。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="room">
+  <!-- the library: pick a book -->
+  <section id="shelf" class="screen on">
+    <h1>午夜立體書</h1>
+    <p class="sub">MIDNIGHT POP-UP BOOK · 膽小的人，請不要在晚上翻開</p>
+    <div id="books"></div>
+    <p class="note">每一篇大約 15 分鐘讀完。看到書頁旁邊的<b>紙拉片</b>，就拉它，最可怕的東西會從書裡彈出來。</p>
+  </section>
+
+  <!-- contents of one book -->
+  <section id="toc" class="screen">
+    <button class="back" data-go="shelf">← 書架</button>
+    <h2 id="tocTitle"></h2>
+    <div id="tocList"></div>
+  </section>
+
+  <!-- reading -->
+  <section id="reader" class="screen">
+    <div id="stageWrap">
+      <div id="book">
+        <div class="page left"><div class="paper"><div id="text"></div></div></div>
+        <div class="page right"><div class="paper"><div class="floor"></div></div><div id="stage"></div></div>
+        <div id="leaf"><div class="front"></div><div class="back"></div></div>
+      </div>
+      <div id="cards"></div>
+    </div>
+    <div id="textPanel"></div>
+    <div id="bar">
+      <button id="bClose" title="闔上書">✕</button>
+      <span id="pageNo"></span>
+      <button id="bPrev" title="上一頁">◀</button>
+      <button id="bNext" title="下一頁">▶</button>
+      <button id="bSound" title="聲音">🔊</button>
+      <button id="bRead" title="朗讀">🗣</button>
+      <button id="bSize" title="字的大小">字</button>
+    </div>
+    <div id="flash"></div>
+  </section>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

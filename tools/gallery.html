@@ -1,0 +1,9 @@
+<!DOCTYPE html><meta charset="utf-8"><body style="background:#3a3036;margin:0;display:flex;flex-wrap:wrap;gap:6px;padding:6px;font:11px sans-serif;color:#ddd">
+<script type="module">
+import { PARTS, partSVG, BACKDROPS } from '../js/parts.js';
+import { backdropSVG } from '../js/backdrops.js';
+const url = (s) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s);
+const only = location.hash.slice(1);
+if (only === 'bg') for (const b of BACKDROPS) document.body.insertAdjacentHTML('beforeend', `<div><img src="${url(backdropSVG(b))}" style="width:300px;height:225px;display:block">${b}</div>`);
+else for (const n of Object.keys(PARTS).filter((n, i, a) => only !== 'm' || i >= a.indexOf('boy'))) { const p = PARTS[n]; document.body.insertAdjacentHTML('beforeend', `<div style="text-align:center"><img src="${url(partSVG(n))}" style="height:${Math.max(60, p.h * (only === 'm' ? 3 : 1.6))}px;display:block;margin:auto">${n}</div>`); }
+</script>
