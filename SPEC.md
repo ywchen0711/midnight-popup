@@ -54,3 +54,9 @@ Props: `flashlight` (beam of light) `lantern` `garlic` `stake` `bloodpool` `phon
 
 ### fx (page effects, optional, use sparingly)
 `lightning` (flash), `shake` (book shakes when the pop springs), `dark` (lights go out, only the pop piece glows), `blood` (red drips at the top of the page), `heartbeat` (heartbeat sound under the page), `whisper` (whisper sound).
+
+## English
+
+Each story also carries English: a top-level `en: { title, blurb }` (title = `sub`), and on every page `en: { text, after }`,
+with `after` exactly on the pages that have a Chinese `after`. The 中文 / English switch on the shelf shows it, and only
+appears when every story has it.
